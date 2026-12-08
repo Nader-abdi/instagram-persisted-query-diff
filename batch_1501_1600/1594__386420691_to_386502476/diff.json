@@ -1,0 +1,458 @@
+{
+  "comparison_index": 1594,
+  "comparison": {
+    "from_folder": "Instagram_4580048163_beta",
+    "to_folder": "Instagram_45900023_alpha",
+    "from_version_code": 386420691,
+    "to_version_code": 386502476,
+    "from_version_name": "458.0.0.48.163",
+    "to_version_name": "459.0.0.0.23"
+  },
+  "summary": {
+    "old_total": 2001,
+    "new_total": 2001,
+    "added": 4,
+    "removed": 4,
+    "changed": 26
+  },
+  "added": [
+    {
+      "operation": "IGQuickSnapStoryGalleryRecapTileInfoQuery",
+      "client_doc_id": "35974475686993495675999318986"
+    },
+    {
+      "operation": "IgLiveWishListSnapshotQuery",
+      "client_doc_id": "19056535137302394912151567563"
+    },
+    {
+      "operation": "LootAddReceivedElementToCanvasMutation",
+      "client_doc_id": "129289425013662019628462927273"
+    },
+    {
+      "operation": "OurStoryBlockedMembersQuery",
+      "client_doc_id": "192129293610991810495756733199"
+    }
+  ],
+  "removed": [
+    {
+      "operation": "BaselFetchSuggestedStickiesQuery",
+      "client_doc_id": "28058430327383270614335116927"
+    },
+    {
+      "operation": "BaselSuggestedStickiesSyncMutation",
+      "client_doc_id": "240389376913660919577363204460"
+    },
+    {
+      "operation": "IGCommentInsightsOptinStatusMutation",
+      "client_doc_id": "34077348003540024418408340205"
+    },
+    {
+      "operation": "IGDirectGetE2EEThreadsQuery",
+      "client_doc_id": "33676078533097978904299792790"
+    }
+  ],
+  "changed": [
+    {
+      "operation": "BSLCarouselQuotePostLikedFeedQuery",
+      "old_client_doc_id": "36560353096271439608623804659",
+      "new_client_doc_id": "36560353098835187919594814739",
+      "changes": {
+        "client_doc_id": {
+          "old": "36560353096271439608623804659",
+          "new": "36560353098835187919594814739"
+        },
+        "operation_text_hash": {
+          "old": "6271439608623804659",
+          "new": "8835187919594814739"
+        }
+      }
+    },
+    {
+      "operation": "BSLCarouselQuotePostSavedFeedQuery",
+      "old_client_doc_id": "139106277717861595438606402328",
+      "new_client_doc_id": "139106277715624478473487632732",
+      "changes": {
+        "client_doc_id": {
+          "old": "139106277717861595438606402328",
+          "new": "139106277715624478473487632732"
+        },
+        "operation_text_hash": {
+          "old": "17861595438606402328",
+          "new": "15624478473487632732"
+        }
+      }
+    },
+    {
+      "operation": "BSLCarouselQuotePostYourPostsFeedQuery",
+      "old_client_doc_id": "42779003121435137224509026769",
+      "new_client_doc_id": "42779003125157950813555735386",
+      "changes": {
+        "client_doc_id": {
+          "old": "42779003121435137224509026769",
+          "new": "42779003125157950813555735386"
+        },
+        "operation_text_hash": {
+          "old": "1435137224509026769",
+          "new": "5157950813555735386"
+        }
+      }
+    },
+    {
+      "operation": "BaselCreatorChannelContentQuery",
+      "old_client_doc_id": "338493678918092978877690287354",
+      "new_client_doc_id": "33849367897655139502732524438",
+      "changes": {
+        "client_doc_id": {
+          "old": "338493678918092978877690287354",
+          "new": "33849367897655139502732524438"
+        },
+        "operation_text_hash": {
+          "old": "18092978877690287354",
+          "new": "7655139502732524438"
+        }
+      }
+    },
+    {
+      "operation": "BaselCreatorChannelsQuery",
+      "old_client_doc_id": "151390200811417682161104780368",
+      "new_client_doc_id": "15139020085404429112656010695",
+      "changes": {
+        "client_doc_id": {
+          "old": "151390200811417682161104780368",
+          "new": "15139020085404429112656010695"
+        },
+        "operation_text_hash": {
+          "old": "11417682161104780368",
+          "new": "5404429112656010695"
+        }
+      }
+    },
+    {
+      "operation": "BaselFetchUnifiedSavedItemsQuery",
+      "old_client_doc_id": "177080321918406969747327099901",
+      "new_client_doc_id": "177080321917219769216086827220",
+      "changes": {
+        "client_doc_id": {
+          "old": "177080321918406969747327099901",
+          "new": "177080321917219769216086827220"
+        },
+        "operation_text_hash": {
+          "old": "18406969747327099901",
+          "new": "17219769216086827220"
+        }
+      }
+    },
+    {
+      "operation": "BaselReframeFetchMediaQuery",
+      "old_client_doc_id": "39107432476816568468472305902",
+      "new_client_doc_id": "39107432473776344791382951708",
+      "changes": {
+        "client_doc_id": {
+          "old": "39107432476816568468472305902",
+          "new": "39107432473776344791382951708"
+        },
+        "operation_text_hash": {
+          "old": "6816568468472305902",
+          "new": "3776344791382951708"
+        }
+      }
+    },
+    {
+      "operation": "EMSCatalogQuery",
+      "old_client_doc_id": "380705004469480491855119299",
+      "new_client_doc_id": "380705004413284431075030651607",
+      "changes": {
+        "client_doc_id": {
+          "old": "380705004469480491855119299",
+          "new": "380705004413284431075030651607"
+        },
+        "operation_text_hash": {
+          "old": "69480491855119299",
+          "new": "13284431075030651607"
+        }
+      }
+    },
+    {
+      "operation": "EMSElementSearchQuery",
+      "old_client_doc_id": "16017316888227490676531468818",
+      "new_client_doc_id": "16017316889867643762598523842",
+      "changes": {
+        "client_doc_id": {
+          "old": "16017316888227490676531468818",
+          "new": "16017316889867643762598523842"
+        },
+        "operation_text_hash": {
+          "old": "8227490676531468818",
+          "new": "9867643762598523842"
+        }
+      }
+    },
+    {
+      "operation": "EddyVNextHistoryQuery",
+      "old_client_doc_id": "18277663046335345211731531013",
+      "new_client_doc_id": "18277663044723146983938419645",
+      "changes": {
+        "client_doc_id": {
+          "old": "18277663046335345211731531013",
+          "new": "18277663044723146983938419645"
+        },
+        "operation_text_hash": {
+          "old": "6335345211731531013",
+          "new": "4723146983938419645"
+        }
+      }
+    },
+    {
+      "operation": "FetchOverflowBubbleItemsQuery",
+      "old_client_doc_id": "15581911573529760348424594025",
+      "new_client_doc_id": "155819115717315803417441803301",
+      "changes": {
+        "client_doc_id": {
+          "old": "15581911573529760348424594025",
+          "new": "155819115717315803417441803301"
+        },
+        "operation_text_hash": {
+          "old": "3529760348424594025",
+          "new": "17315803417441803301"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    },
+    {
+      "operation": "FxFoaToWaLinkingUpsellEligibilityQueries",
+      "old_client_doc_id": "139359194414067269647990295153",
+      "new_client_doc_id": "13935919446715876203892508984",
+      "changes": {
+        "client_doc_id": {
+          "old": "139359194414067269647990295153",
+          "new": "13935919446715876203892508984"
+        },
+        "operation_text_hash": {
+          "old": "14067269647990295153",
+          "new": "6715876203892508984"
+        }
+      }
+    },
+    {
+      "operation": "IGDirectRealtimeDeltas",
+      "old_client_doc_id": "282349697912721716772497088617",
+      "new_client_doc_id": "282349697914685553513975020520",
+      "changes": {
+        "client_doc_id": {
+          "old": "282349697912721716772497088617",
+          "new": "282349697914685553513975020520"
+        },
+        "operation_text_hash": {
+          "old": "12721716772497088617",
+          "new": "14685553513975020520"
+        }
+      }
+    },
+    {
+      "operation": "IGMaisaNullStateQuery",
+      "old_client_doc_id": "30900211518799958393946578931",
+      "new_client_doc_id": "30900211512076363451219350500",
+      "changes": {
+        "client_doc_id": {
+          "old": "30900211518799958393946578931",
+          "new": "30900211512076363451219350500"
+        },
+        "operation_text_hash": {
+          "old": "8799958393946578931",
+          "new": "2076363451219350500"
+        }
+      }
+    },
+    {
+      "operation": "IGQuickSnapGetSingleItemQuery",
+      "old_client_doc_id": "4049325535389558268579756499",
+      "new_client_doc_id": "404932553511183530440608506968",
+      "changes": {
+        "client_doc_id": {
+          "old": "4049325535389558268579756499",
+          "new": "404932553511183530440608506968"
+        },
+        "operation_text_hash": {
+          "old": "389558268579756499",
+          "new": "11183530440608506968"
+        }
+      }
+    },
+    {
+      "operation": "ListFeedQuery",
+      "old_client_doc_id": "23905034195437121991478314538",
+      "new_client_doc_id": "239050341912455020843943699137",
+      "changes": {
+        "client_doc_id": {
+          "old": "23905034195437121991478314538",
+          "new": "239050341912455020843943699137"
+        },
+        "operation_text_hash": {
+          "old": "5437121991478314538",
+          "new": "12455020843943699137"
+        }
+      }
+    },
+    {
+      "operation": "MediaSearchQuery",
+      "old_client_doc_id": "25222090256804880728990466743",
+      "new_client_doc_id": "25222090259760190819230923866",
+      "changes": {
+        "client_doc_id": {
+          "old": "25222090256804880728990466743",
+          "new": "25222090259760190819230923866"
+        },
+        "operation_text_hash": {
+          "old": "6804880728990466743",
+          "new": "9760190819230923866"
+        }
+      }
+    },
+    {
+      "operation": "NullStateSuggestModuleQuery",
+      "old_client_doc_id": "392602357916542086002859782802",
+      "new_client_doc_id": "39260235792130394477725392331",
+      "changes": {
+        "client_doc_id": {
+          "old": "392602357916542086002859782802",
+          "new": "39260235792130394477725392331"
+        },
+        "operation_text_hash": {
+          "old": "16542086002859782802",
+          "new": "2130394477725392331"
+        }
+      }
+    },
+    {
+      "operation": "OurStoryMemberCandidatesQuery",
+      "old_client_doc_id": "49575724714785857059191978671",
+      "new_client_doc_id": "4957572475723804654465768658",
+      "changes": {
+        "client_doc_id": {
+          "old": "49575724714785857059191978671",
+          "new": "4957572475723804654465768658"
+        },
+        "operation_text_hash": {
+          "old": "14785857059191978671",
+          "new": "5723804654465768658"
+        }
+      }
+    },
+    {
+      "operation": "RecommendAccountsSearch",
+      "old_client_doc_id": "298646249314978055419888169701",
+      "new_client_doc_id": "29864624934639855085789480437",
+      "changes": {
+        "client_doc_id": {
+          "old": "298646249314978055419888169701",
+          "new": "29864624934639855085789480437"
+        },
+        "operation_text_hash": {
+          "old": "14978055419888169701",
+          "new": "4639855085789480437"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    },
+    {
+      "operation": "RestyleAttributionBottomSheetQuery",
+      "old_client_doc_id": "325271037417626072145664186129",
+      "new_client_doc_id": "32527103745062641938409184915",
+      "changes": {
+        "client_doc_id": {
+          "old": "325271037417626072145664186129",
+          "new": "32527103745062641938409184915"
+        },
+        "operation_text_hash": {
+          "old": "17626072145664186129",
+          "new": "5062641938409184915"
+        }
+      }
+    },
+    {
+      "operation": "SerpLayoutUnitTopicQuery",
+      "old_client_doc_id": "77847208813616188423640227299",
+      "new_client_doc_id": "7784720885206872994370779014",
+      "changes": {
+        "client_doc_id": {
+          "old": "77847208813616188423640227299",
+          "new": "7784720885206872994370779014"
+        },
+        "operation_text_hash": {
+          "old": "13616188423640227299",
+          "new": "5206872994370779014"
+        }
+      }
+    },
+    {
+      "operation": "ShopEverythingMediaEligibilityBatchQuery",
+      "old_client_doc_id": "6731647231139759193401244640",
+      "new_client_doc_id": "67316472316960612285112345804",
+      "changes": {
+        "client_doc_id": {
+          "old": "6731647231139759193401244640",
+          "new": "67316472316960612285112345804"
+        },
+        "operation_text_hash": {
+          "old": "1139759193401244640",
+          "new": "16960612285112345804"
+        }
+      }
+    },
+    {
+      "operation": "TopSerpQuery",
+      "old_client_doc_id": "41853168191333808756279682925",
+      "new_client_doc_id": "418531681914085478147810027950",
+      "changes": {
+        "client_doc_id": {
+          "old": "41853168191333808756279682925",
+          "new": "418531681914085478147810027950"
+        },
+        "operation_text_hash": {
+          "old": "1333808756279682925",
+          "new": "14085478147810027950"
+        }
+      }
+    },
+    {
+      "operation": "TopSerpQuery_At_Pando_Connection_Pagination_Query_pando_connection_query",
+      "old_client_doc_id": "33150167774687840129443849125",
+      "new_client_doc_id": "33150167779604843479953477996",
+      "changes": {
+        "client_doc_id": {
+          "old": "33150167774687840129443849125",
+          "new": "33150167779604843479953477996"
+        },
+        "operation_text_hash": {
+          "old": "4687840129443849125",
+          "new": "9604843479953477996"
+        }
+      }
+    },
+    {
+      "operation": "TypeaheadSearchQuery",
+      "old_client_doc_id": "702998553222031219674624146",
+      "new_client_doc_id": "7029985515707477255893289268",
+      "changes": {
+        "client_doc_id": {
+          "old": "702998553222031219674624146",
+          "new": "7029985515707477255893289268"
+        },
+        "operation_text_hash": {
+          "old": "3222031219674624146",
+          "new": "15707477255893289268"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    }
+  ]
+}
