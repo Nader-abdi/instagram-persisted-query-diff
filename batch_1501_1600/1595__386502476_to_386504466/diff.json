@@ -1,0 +1,166 @@
+{
+  "comparison_index": 1595,
+  "comparison": {
+    "from_folder": "Instagram_45900023_alpha",
+    "to_folder": "Instagram_45900041_alpha",
+    "from_version_code": 386502476,
+    "to_version_code": 386504466,
+    "from_version_name": "459.0.0.0.23",
+    "to_version_name": "459.0.0.0.41"
+  },
+  "summary": {
+    "old_total": 2001,
+    "new_total": 2003,
+    "added": 2,
+    "removed": 0,
+    "changed": 9
+  },
+  "added": [
+    {
+      "operation": "IgLiveWishListUpdatesSubscription",
+      "client_doc_id": "18096802628096538182045042250"
+    },
+    {
+      "operation": "LongformAutoClipAddToFeatureMutation",
+      "client_doc_id": "29407420685695335710824247774"
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "operation": "ListFeedQuery",
+      "old_client_doc_id": "239050341912455020843943699137",
+      "new_client_doc_id": "23905034199051227135149411961",
+      "changes": {
+        "client_doc_id": {
+          "old": "239050341912455020843943699137",
+          "new": "23905034199051227135149411961"
+        },
+        "operation_text_hash": {
+          "old": "12455020843943699137",
+          "new": "9051227135149411961"
+        }
+      }
+    },
+    {
+      "operation": "LongformAutoClipFeatureSuggestionsQuery",
+      "old_client_doc_id": "3630424838661208011824404182",
+      "new_client_doc_id": "36304248382464755703077113475",
+      "changes": {
+        "client_doc_id": {
+          "old": "3630424838661208011824404182",
+          "new": "36304248382464755703077113475"
+        },
+        "operation_text_hash": {
+          "old": "661208011824404182",
+          "new": "2464755703077113475"
+        }
+      }
+    },
+    {
+      "operation": "MediaSearchQuery",
+      "old_client_doc_id": "25222090259760190819230923866",
+      "new_client_doc_id": "25222090252581429684972416667",
+      "changes": {
+        "client_doc_id": {
+          "old": "25222090259760190819230923866",
+          "new": "25222090252581429684972416667"
+        },
+        "operation_text_hash": {
+          "old": "9760190819230923866",
+          "new": "2581429684972416667"
+        }
+      }
+    },
+    {
+      "operation": "SportsGameAccountsQuery",
+      "old_client_doc_id": "211320155315310252723417276282",
+      "new_client_doc_id": "211320155317711003749536217955",
+      "changes": {
+        "client_doc_id": {
+          "old": "211320155315310252723417276282",
+          "new": "211320155317711003749536217955"
+        },
+        "operation_text_hash": {
+          "old": "15310252723417276282",
+          "new": "17711003749536217955"
+        }
+      }
+    },
+    {
+      "operation": "SportsHighlightAuthorsQuery",
+      "old_client_doc_id": "32407587066934565690531213548",
+      "new_client_doc_id": "324075870611222643088975491372",
+      "changes": {
+        "client_doc_id": {
+          "old": "32407587066934565690531213548",
+          "new": "324075870611222643088975491372"
+        },
+        "operation_text_hash": {
+          "old": "6934565690531213548",
+          "new": "11222643088975491372"
+        }
+      }
+    },
+    {
+      "operation": "SportsLeagueDirectoriesQuery",
+      "old_client_doc_id": "240893061612441664514554467111",
+      "new_client_doc_id": "24089306166012905120482450444",
+      "changes": {
+        "client_doc_id": {
+          "old": "240893061612441664514554467111",
+          "new": "24089306166012905120482450444"
+        },
+        "operation_text_hash": {
+          "old": "12441664514554467111",
+          "new": "6012905120482450444"
+        }
+      }
+    },
+    {
+      "operation": "SportsScoreboardGameSlateQuery",
+      "old_client_doc_id": "40951610482798485280539367243",
+      "new_client_doc_id": "40951610484928499869799788314",
+      "changes": {
+        "client_doc_id": {
+          "old": "40951610482798485280539367243",
+          "new": "40951610484928499869799788314"
+        },
+        "operation_text_hash": {
+          "old": "2798485280539367243",
+          "new": "4928499869799788314"
+        }
+      }
+    },
+    {
+      "operation": "SportsTeamGamesQuery",
+      "old_client_doc_id": "39576477757419085746462234268",
+      "new_client_doc_id": "39576477752644721732954943416",
+      "changes": {
+        "client_doc_id": {
+          "old": "39576477757419085746462234268",
+          "new": "39576477752644721732954943416"
+        },
+        "operation_text_hash": {
+          "old": "7419085746462234268",
+          "new": "2644721732954943416"
+        }
+      }
+    },
+    {
+      "operation": "SportsTeamPlayersQuery",
+      "old_client_doc_id": "1665869137493490717433317984",
+      "new_client_doc_id": "1665869136352987240317026281",
+      "changes": {
+        "client_doc_id": {
+          "old": "1665869137493490717433317984",
+          "new": "1665869136352987240317026281"
+        },
+        "operation_text_hash": {
+          "old": "7493490717433317984",
+          "new": "6352987240317026281"
+        }
+      }
+    }
+  ]
+}
