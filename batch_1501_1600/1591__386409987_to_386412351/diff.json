@@ -1,0 +1,112 @@
+{
+  "comparison_index": 1591,
+  "comparison": {
+    "from_folder": "Instagram_458000114_alpha",
+    "to_folder": "Instagram_458000137_alpha",
+    "from_version_code": 386409987,
+    "to_version_code": 386412351,
+    "from_version_name": "458.0.0.0.114",
+    "to_version_name": "458.0.0.0.137"
+  },
+  "summary": {
+    "old_total": 1993,
+    "new_total": 1993,
+    "added": 0,
+    "removed": 0,
+    "changed": 6
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "operation": "BSLCarouselQuotePostLikedFeedQuery",
+      "old_client_doc_id": "36560353098799777014760112518",
+      "new_client_doc_id": "36560353091666382008199295237",
+      "changes": {
+        "client_doc_id": {
+          "old": "36560353098799777014760112518",
+          "new": "36560353091666382008199295237"
+        },
+        "operation_text_hash": {
+          "old": "8799777014760112518",
+          "new": "1666382008199295237"
+        }
+      }
+    },
+    {
+      "operation": "BSLCarouselQuotePostSavedFeedQuery",
+      "old_client_doc_id": "139106277713017849787506032812",
+      "new_client_doc_id": "139106277713095584630784317368",
+      "changes": {
+        "client_doc_id": {
+          "old": "139106277713017849787506032812",
+          "new": "139106277713095584630784317368"
+        },
+        "operation_text_hash": {
+          "old": "13017849787506032812",
+          "new": "13095584630784317368"
+        }
+      }
+    },
+    {
+      "operation": "BSLCarouselQuotePostYourPostsFeedQuery",
+      "old_client_doc_id": "427790031211733693098892498333",
+      "new_client_doc_id": "42779003129275536103712742217",
+      "changes": {
+        "client_doc_id": {
+          "old": "427790031211733693098892498333",
+          "new": "42779003129275536103712742217"
+        },
+        "operation_text_hash": {
+          "old": "11733693098892498333",
+          "new": "9275536103712742217"
+        }
+      }
+    },
+    {
+      "operation": "ListFeedQuery",
+      "old_client_doc_id": "23905034199907722435325683077",
+      "new_client_doc_id": "2390503419345024172318766370",
+      "changes": {
+        "client_doc_id": {
+          "old": "23905034199907722435325683077",
+          "new": "2390503419345024172318766370"
+        },
+        "operation_text_hash": {
+          "old": "9907722435325683077",
+          "new": "345024172318766370"
+        }
+      }
+    },
+    {
+      "operation": "MediaSearchQuery",
+      "old_client_doc_id": "252220902511568318039505100011",
+      "new_client_doc_id": "252220902515578163434569787940",
+      "changes": {
+        "client_doc_id": {
+          "old": "252220902511568318039505100011",
+          "new": "252220902515578163434569787940"
+        },
+        "operation_text_hash": {
+          "old": "11568318039505100011",
+          "new": "15578163434569787940"
+        }
+      }
+    },
+    {
+      "operation": "ServerDraftsQuery",
+      "old_client_doc_id": "399114675615013947077450785538",
+      "new_client_doc_id": "399114675610627638961524246901",
+      "changes": {
+        "client_doc_id": {
+          "old": "399114675615013947077450785538",
+          "new": "399114675610627638961524246901"
+        },
+        "operation_text_hash": {
+          "old": "15013947077450785538",
+          "new": "10627638961524246901"
+        }
+      }
+    }
+  ]
+}
