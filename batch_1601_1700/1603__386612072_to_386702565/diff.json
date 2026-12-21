@@ -1,0 +1,878 @@
+{
+  "comparison_index": 1603,
+  "comparison": {
+    "from_folder": "Instagram_460003074_beta",
+    "to_folder": "Instagram_46100022_alpha",
+    "from_version_code": 386612072,
+    "to_version_code": 386702565,
+    "from_version_name": "460.0.0.30.74",
+    "to_version_name": "461.0.0.0.22"
+  },
+  "summary": {
+    "old_total": 2043,
+    "new_total": 2043,
+    "added": 3,
+    "removed": 3,
+    "changed": 54
+  },
+  "added": [
+    {
+      "operation": "FetchTimeToolsSettings",
+      "client_doc_id": "305087821010493165658179248329"
+    },
+    {
+      "operation": "IGProfileReelsTabReorder",
+      "client_doc_id": "345901575312608250847889171233"
+    },
+    {
+      "operation": "MuseProjectQuery",
+      "client_doc_id": "237383972211663046066341241913"
+    }
+  ],
+  "removed": [
+    {
+      "operation": "ClipsDynamicContentLaneQuery",
+      "client_doc_id": "280408755717320147815697900609"
+    },
+    {
+      "operation": "FetchFocusWindows",
+      "client_doc_id": "24440972008398680741020199604"
+    },
+    {
+      "operation": "TaggingSuggestionsBffsQuery",
+      "client_doc_id": "16852151115272198002526758529"
+    }
+  ],
+  "changed": [
+    {
+      "operation": "AddToListFeedMutation",
+      "old_client_doc_id": "417009988912280028238336126166",
+      "new_client_doc_id": "41700998897745124599141085070",
+      "changes": {
+        "client_doc_id": {
+          "old": "417009988912280028238336126166",
+          "new": "41700998897745124599141085070"
+        },
+        "operation_text_hash": {
+          "old": "12280028238336126166",
+          "new": "7745124599141085070"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    },
+    {
+      "operation": "BSLCarouselQuotePostLikedFeedQuery",
+      "old_client_doc_id": "36560353092285604853669142111",
+      "new_client_doc_id": "36560353095119277559947378225",
+      "changes": {
+        "client_doc_id": {
+          "old": "36560353092285604853669142111",
+          "new": "36560353095119277559947378225"
+        },
+        "operation_text_hash": {
+          "old": "2285604853669142111",
+          "new": "5119277559947378225"
+        }
+      }
+    },
+    {
+      "operation": "BSLCarouselQuotePostSavedFeedQuery",
+      "old_client_doc_id": "139106277711741567824051162846",
+      "new_client_doc_id": "13910627771283192567755658170",
+      "changes": {
+        "client_doc_id": {
+          "old": "139106277711741567824051162846",
+          "new": "13910627771283192567755658170"
+        },
+        "operation_text_hash": {
+          "old": "11741567824051162846",
+          "new": "1283192567755658170"
+        }
+      }
+    },
+    {
+      "operation": "BSLCarouselQuotePostYourPostsFeedQuery",
+      "old_client_doc_id": "427790031217493935718574582412",
+      "new_client_doc_id": "42779003127789604588039078823",
+      "changes": {
+        "client_doc_id": {
+          "old": "427790031217493935718574582412",
+          "new": "42779003127789604588039078823"
+        },
+        "operation_text_hash": {
+          "old": "17493935718574582412",
+          "new": "7789604588039078823"
+        }
+      }
+    },
+    {
+      "operation": "BaselAudioPreScanScanQuery",
+      "old_client_doc_id": "33032354838533140211761124950",
+      "new_client_doc_id": "330323548315940332735830628796",
+      "changes": {
+        "client_doc_id": {
+          "old": "33032354838533140211761124950",
+          "new": "330323548315940332735830628796"
+        },
+        "operation_text_hash": {
+          "old": "8533140211761124950",
+          "new": "15940332735830628796"
+        }
+      }
+    },
+    {
+      "operation": "BaselAudioPreScanScanSubscription",
+      "old_client_doc_id": "40327087386856395418123253120",
+      "new_client_doc_id": "40327087383060389585108872575",
+      "changes": {
+        "client_doc_id": {
+          "old": "40327087386856395418123253120",
+          "new": "40327087383060389585108872575"
+        },
+        "operation_text_hash": {
+          "old": "6856395418123253120",
+          "new": "3060389585108872575"
+        }
+      }
+    },
+    {
+      "operation": "ChannelsAirwaveFeedQuery",
+      "old_client_doc_id": "1332934566472090033930899924",
+      "new_client_doc_id": "13329345667320096419391700123",
+      "changes": {
+        "client_doc_id": {
+          "old": "1332934566472090033930899924",
+          "new": "13329345667320096419391700123"
+        },
+        "operation_text_hash": {
+          "old": "472090033930899924",
+          "new": "7320096419391700123"
+        }
+      }
+    },
+    {
+      "operation": "CheckoutSetupMutation",
+      "old_client_doc_id": "19082528759799160885971633062",
+      "new_client_doc_id": "19082528754687369840150835563",
+      "changes": {
+        "client_doc_id": {
+          "old": "19082528759799160885971633062",
+          "new": "19082528754687369840150835563"
+        },
+        "operation_text_hash": {
+          "old": "9799160885971633062",
+          "new": "4687369840150835563"
+        }
+      }
+    },
+    {
+      "operation": "ClipsContentLaneFeedQuery",
+      "old_client_doc_id": "177947336815318526082559571452",
+      "new_client_doc_id": "17794733684609059846960437211",
+      "changes": {
+        "client_doc_id": {
+          "old": "177947336815318526082559571452",
+          "new": "17794733684609059846960437211"
+        },
+        "operation_text_hash": {
+          "old": "15318526082559571452",
+          "new": "4609059846960437211"
+        }
+      }
+    },
+    {
+      "operation": "ClipsFundraiserQuery",
+      "old_client_doc_id": "127985091713369729779866367279",
+      "new_client_doc_id": "127985091710001259872285045176",
+      "changes": {
+        "client_doc_id": {
+          "old": "127985091713369729779866367279",
+          "new": "127985091710001259872285045176"
+        },
+        "operation_text_hash": {
+          "old": "13369729779866367279",
+          "new": "10001259872285045176"
+        }
+      }
+    },
+    {
+      "operation": "ClipsProfileQuery",
+      "old_client_doc_id": "20904923162603599089163662414",
+      "new_client_doc_id": "20904923165432480975951401132",
+      "changes": {
+        "client_doc_id": {
+          "old": "20904923162603599089163662414",
+          "new": "20904923165432480975951401132"
+        },
+        "operation_text_hash": {
+          "old": "2603599089163662414",
+          "new": "5432480975951401132"
+        }
+      }
+    },
+    {
+      "operation": "ClipsSeriesLaneFeedQuery",
+      "old_client_doc_id": "290702904310414899681746517878",
+      "new_client_doc_id": "290702904315002179017504871520",
+      "changes": {
+        "client_doc_id": {
+          "old": "290702904310414899681746517878",
+          "new": "290702904315002179017504871520"
+        },
+        "operation_text_hash": {
+          "old": "10414899681746517878",
+          "new": "15002179017504871520"
+        }
+      }
+    },
+    {
+      "operation": "EddyMessagesVNextSubscription",
+      "old_client_doc_id": "230870253382687908087995946",
+      "new_client_doc_id": "2308702533677387758449339028",
+      "changes": {
+        "client_doc_id": {
+          "old": "230870253382687908087995946",
+          "new": "2308702533677387758449339028"
+        },
+        "operation_text_hash": {
+          "old": "382687908087995946",
+          "new": "3677387758449339028"
+        }
+      }
+    },
+    {
+      "operation": "EddyVNextHistoryQuery",
+      "old_client_doc_id": "18277663046736206816715176278",
+      "new_client_doc_id": "182776630410417385272579108799",
+      "changes": {
+        "client_doc_id": {
+          "old": "18277663046736206816715176278",
+          "new": "182776630410417385272579108799"
+        },
+        "operation_text_hash": {
+          "old": "6736206816715176278",
+          "new": "10417385272579108799"
+        }
+      }
+    },
+    {
+      "operation": "FetchRingsRosterQuery",
+      "old_client_doc_id": "105466803015719581376858043482",
+      "new_client_doc_id": "105466803017607061488578318142",
+      "changes": {
+        "client_doc_id": {
+          "old": "105466803015719581376858043482",
+          "new": "105466803017607061488578318142"
+        },
+        "operation_text_hash": {
+          "old": "15719581376858043482",
+          "new": "17607061488578318142"
+        }
+      }
+    },
+    {
+      "operation": "FetchSharedActivitySectionQuery",
+      "old_client_doc_id": "24253339873292679680134636538",
+      "new_client_doc_id": "24253339876125512172465655863",
+      "changes": {
+        "client_doc_id": {
+          "old": "24253339873292679680134636538",
+          "new": "24253339876125512172465655863"
+        },
+        "operation_text_hash": {
+          "old": "3292679680134636538",
+          "new": "6125512172465655863"
+        }
+      }
+    },
+    {
+      "operation": "FetchSharedTyaInterestsQuery",
+      "old_client_doc_id": "57314488017903453326246077009",
+      "new_client_doc_id": "5731448804061325488100748799",
+      "changes": {
+        "client_doc_id": {
+          "old": "57314488017903453326246077009",
+          "new": "5731448804061325488100748799"
+        },
+        "operation_text_hash": {
+          "old": "17903453326246077009",
+          "new": "4061325488100748799"
+        }
+      }
+    },
+    {
+      "operation": "FollowInterestFeedMutation",
+      "old_client_doc_id": "122004162115321911736024076041",
+      "new_client_doc_id": "12200416216474051484966261274",
+      "changes": {
+        "client_doc_id": {
+          "old": "122004162115321911736024076041",
+          "new": "12200416216474051484966261274"
+        },
+        "operation_text_hash": {
+          "old": "15321911736024076041",
+          "new": "6474051484966261274"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    },
+    {
+      "operation": "GetAsyncPublishUploadStatus",
+      "old_client_doc_id": "421203581617096035769944970026",
+      "new_client_doc_id": "42120358166477729930033670514",
+      "changes": {
+        "client_doc_id": {
+          "old": "421203581617096035769944970026",
+          "new": "42120358166477729930033670514"
+        },
+        "operation_text_hash": {
+          "old": "17096035769944970026",
+          "new": "6477729930033670514"
+        }
+      }
+    },
+    {
+      "operation": "IGAsyncPublishUploadStatusLiveQuery",
+      "old_client_doc_id": "36402706698947301882325107536",
+      "new_client_doc_id": "364027066912753064193391939354",
+      "changes": {
+        "client_doc_id": {
+          "old": "36402706698947301882325107536",
+          "new": "364027066912753064193391939354"
+        },
+        "operation_text_hash": {
+          "old": "8947301882325107536",
+          "new": "12753064193391939354"
+        }
+      }
+    },
+    {
+      "operation": "IGExploreWatchHistoryQuery",
+      "old_client_doc_id": "201171249215127132115941488312",
+      "new_client_doc_id": "20117124922108948435419876665",
+      "changes": {
+        "client_doc_id": {
+          "old": "201171249215127132115941488312",
+          "new": "20117124922108948435419876665"
+        },
+        "operation_text_hash": {
+          "old": "15127132115941488312",
+          "new": "2108948435419876665"
+        }
+      }
+    },
+    {
+      "operation": "IGNativePdpPrefetchBatchQuery",
+      "old_client_doc_id": "4422552971079296876496802781",
+      "new_client_doc_id": "4422552974151953042194401217",
+      "changes": {
+        "client_doc_id": {
+          "old": "4422552971079296876496802781",
+          "new": "4422552974151953042194401217"
+        },
+        "operation_text_hash": {
+          "old": "1079296876496802781",
+          "new": "4151953042194401217"
+        }
+      }
+    },
+    {
+      "operation": "IGNativePdpPrefetchQuery",
+      "old_client_doc_id": "1916166864299179812954692322",
+      "new_client_doc_id": "1916166869820284161696389505",
+      "changes": {
+        "client_doc_id": {
+          "old": "1916166864299179812954692322",
+          "new": "1916166869820284161696389505"
+        },
+        "operation_text_hash": {
+          "old": "4299179812954692322",
+          "new": "9820284161696389505"
+        }
+      }
+    },
+    {
+      "operation": "IGNativePdpProductInfoFetchQuery",
+      "old_client_doc_id": "17176164358093279510113257936",
+      "new_client_doc_id": "171761643511396012348265673547",
+      "changes": {
+        "client_doc_id": {
+          "old": "17176164358093279510113257936",
+          "new": "171761643511396012348265673547"
+        },
+        "operation_text_hash": {
+          "old": "8093279510113257936",
+          "new": "11396012348265673547"
+        }
+      }
+    },
+    {
+      "operation": "IGPFPLikersQuery",
+      "old_client_doc_id": "185729103713982346819332664150",
+      "new_client_doc_id": "18572910375197367217750657147",
+      "changes": {
+        "client_doc_id": {
+          "old": "185729103713982346819332664150",
+          "new": "18572910375197367217750657147"
+        },
+        "operation_text_hash": {
+          "old": "13982346819332664150",
+          "new": "5197367217750657147"
+        }
+      }
+    },
+    {
+      "operation": "IGProactiveWarningBannerQuery",
+      "old_client_doc_id": "379445192111180219575527333484",
+      "new_client_doc_id": "379445192110702655053772045828",
+      "changes": {
+        "client_doc_id": {
+          "old": "379445192111180219575527333484",
+          "new": "379445192110702655053772045828"
+        },
+        "operation_text_hash": {
+          "old": "11180219575527333484",
+          "new": "10702655053772045828"
+        }
+      }
+    },
+    {
+      "operation": "IGProactiveWarningEpdBannerQuery",
+      "old_client_doc_id": "3583560914835203200889821335",
+      "new_client_doc_id": "3583560916366125985619649752",
+      "changes": {
+        "client_doc_id": {
+          "old": "3583560914835203200889821335",
+          "new": "3583560916366125985619649752"
+        },
+        "operation_text_hash": {
+          "old": "4835203200889821335",
+          "new": "6366125985619649752"
+        }
+      }
+    },
+    {
+      "operation": "IGProfileTimelineQuery",
+      "old_client_doc_id": "56030350812150823223928689310",
+      "new_client_doc_id": "5603035081761143179743726350",
+      "changes": {
+        "client_doc_id": {
+          "old": "56030350812150823223928689310",
+          "new": "5603035081761143179743726350"
+        },
+        "operation_text_hash": {
+          "old": "12150823223928689310",
+          "new": "1761143179743726350"
+        }
+      }
+    },
+    {
+      "operation": "IGShopLabPdpBasicProductInfoQuery",
+      "old_client_doc_id": "3746615241881998491430809598",
+      "new_client_doc_id": "3746615241946957749079437601",
+      "changes": {
+        "client_doc_id": {
+          "old": "3746615241881998491430809598",
+          "new": "3746615241946957749079437601"
+        },
+        "operation_text_hash": {
+          "old": "1881998491430809598",
+          "new": "1946957749079437601"
+        }
+      }
+    },
+    {
+      "operation": "ListFeedQuery",
+      "old_client_doc_id": "239050341911420923193276897141",
+      "new_client_doc_id": "23905034196812750072446099265",
+      "changes": {
+        "client_doc_id": {
+          "old": "239050341911420923193276897141",
+          "new": "23905034196812750072446099265"
+        },
+        "operation_text_hash": {
+          "old": "11420923193276897141",
+          "new": "6812750072446099265"
+        }
+      }
+    },
+    {
+      "operation": "LootFetchCanvasQuery",
+      "old_client_doc_id": "7020227989166212829287391396",
+      "new_client_doc_id": "70202279817564443540497017461",
+      "changes": {
+        "client_doc_id": {
+          "old": "7020227989166212829287391396",
+          "new": "70202279817564443540497017461"
+        },
+        "operation_text_hash": {
+          "old": "9166212829287391396",
+          "new": "17564443540497017461"
+        }
+      }
+    },
+    {
+      "operation": "MediaSearchQuery",
+      "old_client_doc_id": "25222090256502534104190165620",
+      "new_client_doc_id": "25222090259213790015679319285",
+      "changes": {
+        "client_doc_id": {
+          "old": "25222090256502534104190165620",
+          "new": "25222090259213790015679319285"
+        },
+        "operation_text_hash": {
+          "old": "6502534104190165620",
+          "new": "9213790015679319285"
+        }
+      }
+    },
+    {
+      "operation": "RemoveFromListFeedMutation",
+      "old_client_doc_id": "26825103549878261392278070164",
+      "new_client_doc_id": "268251035413453224177140765485",
+      "changes": {
+        "client_doc_id": {
+          "old": "26825103549878261392278070164",
+          "new": "268251035413453224177140765485"
+        },
+        "operation_text_hash": {
+          "old": "9878261392278070164",
+          "new": "13453224177140765485"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    },
+    {
+      "operation": "RemoveViewerFromInterestFeedMutation",
+      "old_client_doc_id": "229827600013641978776645852851",
+      "new_client_doc_id": "22982760003277638111960103180",
+      "changes": {
+        "client_doc_id": {
+          "old": "229827600013641978776645852851",
+          "new": "22982760003277638111960103180"
+        },
+        "operation_text_hash": {
+          "old": "13641978776645852851",
+          "new": "3277638111960103180"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    },
+    {
+      "operation": "SchoolInfoQuery",
+      "old_client_doc_id": "23512210898152799630703598219",
+      "new_client_doc_id": "2351221089579066360860283911",
+      "changes": {
+        "client_doc_id": {
+          "old": "23512210898152799630703598219",
+          "new": "2351221089579066360860283911"
+        },
+        "operation_text_hash": {
+          "old": "8152799630703598219",
+          "new": "579066360860283911"
+        }
+      }
+    },
+    {
+      "operation": "SearchMediaInternalV2Query",
+      "old_client_doc_id": "375203873410839112206357152707",
+      "new_client_doc_id": "37520387343167762523754421298",
+      "changes": {
+        "client_doc_id": {
+          "old": "375203873410839112206357152707",
+          "new": "37520387343167762523754421298"
+        },
+        "operation_text_hash": {
+          "old": "10839112206357152707",
+          "new": "3167762523754421298"
+        }
+      }
+    },
+    {
+      "operation": "ServedRecentsClickMutation",
+      "old_client_doc_id": "6930255727796926182497022863",
+      "new_client_doc_id": "6930255723349020830225697782",
+      "changes": {
+        "client_doc_id": {
+          "old": "6930255727796926182497022863",
+          "new": "6930255723349020830225697782"
+        },
+        "operation_text_hash": {
+          "old": "7796926182497022863",
+          "new": "3349020830225697782"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaLanePaginationQuery",
+      "old_client_doc_id": "59190078913556179110484572961",
+      "new_client_doc_id": "5919007895608515898723001269",
+      "changes": {
+        "client_doc_id": {
+          "old": "59190078913556179110484572961",
+          "new": "5919007895608515898723001269"
+        },
+        "operation_text_hash": {
+          "old": "13556179110484572961",
+          "new": "5608515898723001269"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaLaneSeriesItemsQuery",
+      "old_client_doc_id": "1718813232702660194200829656",
+      "new_client_doc_id": "171881323640291635576750202",
+      "changes": {
+        "client_doc_id": {
+          "old": "1718813232702660194200829656",
+          "new": "171881323640291635576750202"
+        },
+        "operation_text_hash": {
+          "old": "2702660194200829656",
+          "new": "640291635576750202"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaPostSeriesContinuationQuery",
+      "old_client_doc_id": "175389423516975785790690485176",
+      "new_client_doc_id": "175389423517271669625699614984",
+      "changes": {
+        "client_doc_id": {
+          "old": "175389423516975785790690485176",
+          "new": "175389423517271669625699614984"
+        },
+        "operation_text_hash": {
+          "old": "16975785790690485176",
+          "new": "17271669625699614984"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaProfilePlaylistsQuery",
+      "old_client_doc_id": "29043253662789268389156798210",
+      "new_client_doc_id": "29043253664086361926637930560",
+      "changes": {
+        "client_doc_id": {
+          "old": "29043253662789268389156798210",
+          "new": "29043253664086361926637930560"
+        },
+        "operation_text_hash": {
+          "old": "2789268389156798210",
+          "new": "4086361926637930560"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaSavedPlaylistsQuery",
+      "old_client_doc_id": "14060657515234368027470019472",
+      "new_client_doc_id": "140606575111471802376165210021",
+      "changes": {
+        "client_doc_id": {
+          "old": "14060657515234368027470019472",
+          "new": "140606575111471802376165210021"
+        },
+        "operation_text_hash": {
+          "old": "5234368027470019472",
+          "new": "11471802376165210021"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaSeriesPageEpisodesQuery",
+      "old_client_doc_id": "5250343644306084253605039665",
+      "new_client_doc_id": "52503436411271002853554834436",
+      "changes": {
+        "client_doc_id": {
+          "old": "5250343644306084253605039665",
+          "new": "52503436411271002853554834436"
+        },
+        "operation_text_hash": {
+          "old": "4306084253605039665",
+          "new": "11271002853554834436"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaSeriesPageSeriesItemsQuery",
+      "old_client_doc_id": "98058860391174582249050004",
+      "new_client_doc_id": "98058860310299402298893677069",
+      "changes": {
+        "client_doc_id": {
+          "old": "98058860391174582249050004",
+          "new": "98058860310299402298893677069"
+        },
+        "operation_text_hash": {
+          "old": "91174582249050004",
+          "new": "10299402298893677069"
+        }
+      }
+    },
+    {
+      "operation": "ShortDramaUserLinkedMediaPlaylistsQuery",
+      "old_client_doc_id": "39426600948013667705082076612",
+      "new_client_doc_id": "39426600946987105269500152136",
+      "changes": {
+        "client_doc_id": {
+          "old": "39426600948013667705082076612",
+          "new": "39426600946987105269500152136"
+        },
+        "operation_text_hash": {
+          "old": "8013667705082076612",
+          "new": "6987105269500152136"
+        }
+      }
+    },
+    {
+      "operation": "SportsLeagueHighlightsQuery",
+      "old_client_doc_id": "62126103412010804332424354650",
+      "new_client_doc_id": "62126103411988148233295865938",
+      "changes": {
+        "client_doc_id": {
+          "old": "62126103412010804332424354650",
+          "new": "62126103411988148233295865938"
+        },
+        "operation_text_hash": {
+          "old": "12010804332424354650",
+          "new": "11988148233295865938"
+        }
+      }
+    },
+    {
+      "operation": "SportsScoreboardGameSlateQuery",
+      "old_client_doc_id": "40951610484928499869799788314",
+      "new_client_doc_id": "40951610482713881718939782696",
+      "changes": {
+        "client_doc_id": {
+          "old": "40951610484928499869799788314",
+          "new": "40951610482713881718939782696"
+        },
+        "operation_text_hash": {
+          "old": "4928499869799788314",
+          "new": "2713881718939782696"
+        }
+      }
+    },
+    {
+      "operation": "SportsTeamGamesQuery",
+      "old_client_doc_id": "39576477752644721732954943416",
+      "new_client_doc_id": "39576477754760986046300201566",
+      "changes": {
+        "client_doc_id": {
+          "old": "39576477752644721732954943416",
+          "new": "39576477754760986046300201566"
+        },
+        "operation_text_hash": {
+          "old": "2644721732954943416",
+          "new": "4760986046300201566"
+        }
+      }
+    },
+    {
+      "operation": "SportsTeamHighlightsQuery",
+      "old_client_doc_id": "34516098729526046017964441296",
+      "new_client_doc_id": "345160987216351457684412483716",
+      "changes": {
+        "client_doc_id": {
+          "old": "34516098729526046017964441296",
+          "new": "345160987216351457684412483716"
+        },
+        "operation_text_hash": {
+          "old": "9526046017964441296",
+          "new": "16351457684412483716"
+        }
+      }
+    },
+    {
+      "operation": "SubscriptionDigestFeedQuery",
+      "old_client_doc_id": "20099285641283232977336818706",
+      "new_client_doc_id": "20099285645162513246922185004",
+      "changes": {
+        "client_doc_id": {
+          "old": "20099285641283232977336818706",
+          "new": "20099285645162513246922185004"
+        },
+        "operation_text_hash": {
+          "old": "1283232977336818706",
+          "new": "5162513246922185004"
+        }
+      }
+    },
+    {
+      "operation": "UnfollowInterestFeedMutation",
+      "old_client_doc_id": "24606059321973014487688228993",
+      "new_client_doc_id": "246060593217699834406099927904",
+      "changes": {
+        "client_doc_id": {
+          "old": "24606059321973014487688228993",
+          "new": "246060593217699834406099927904"
+        },
+        "operation_text_hash": {
+          "old": "1973014487688228993",
+          "new": "17699834406099927904"
+        },
+        "schema": {
+          "old": "distillery",
+          "new": "instagram"
+        }
+      }
+    },
+    {
+      "operation": "UserLinkedMediaSelectionFeed",
+      "old_client_doc_id": "4628170855149321796023819",
+      "new_client_doc_id": "462817014905555682611285676",
+      "changes": {
+        "client_doc_id": {
+          "old": "4628170855149321796023819",
+          "new": "462817014905555682611285676"
+        },
+        "operation_text_hash": {
+          "old": "855149321796023819",
+          "new": "14905555682611285676"
+        }
+      }
+    },
+    {
+      "operation": "WWWPaginationAPIQuery",
+      "old_client_doc_id": "121055539816828628262370302540",
+      "new_client_doc_id": "12105553987437545010107376100",
+      "changes": {
+        "client_doc_id": {
+          "old": "121055539816828628262370302540",
+          "new": "12105553987437545010107376100"
+        },
+        "operation_text_hash": {
+          "old": "16828628262370302540",
+          "new": "7437545010107376100"
+        }
+      }
+    },
+    {
+      "operation": "WWWStreamingAPIQuery",
+      "old_client_doc_id": "17408923462090636836741378675",
+      "new_client_doc_id": "17408923466400455083281403406",
+      "changes": {
+        "client_doc_id": {
+          "old": "17408923462090636836741378675",
+          "new": "17408923466400455083281403406"
+        },
+        "operation_text_hash": {
+          "old": "2090636836741378675",
+          "new": "6400455083281403406"
+        }
+      }
+    }
+  ]
+}
